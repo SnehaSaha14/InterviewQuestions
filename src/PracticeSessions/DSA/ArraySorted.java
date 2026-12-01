@@ -21,3 +21,5 @@ public class ArraySorted {
                 System.out.println("Array is not sorted");
         }
     }
+    //git add src/PracticeSessions/DSA/ArraySorted.java
+//PS D:\Interview>
